@@ -3,8 +3,8 @@ Diary of this project journey.
 
 ## Entries
 ### Week 01
-[Before I start](Before-I-start)   🟦🟨
-[Learning Docker](Learning-Docker) 🟦🟥
+- [Before I start](Before-I-start)   🟦🟨
+- [Learning Docker](Learning-Docker) 🟦🟥
 
 ## Categories
 - 🟥 DevOps/Deployment/Implementation
