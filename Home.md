@@ -3,10 +3,11 @@ Diary of this project journey.
 
 ## Entries
 ### Week 01
-[Before I start](Before-I-start) 🟦🟨
+[Before I start](Before-I-start)   🟦🟨
+[Learning Docker](Learning-Docker) 🟦🟥
 
 ## Categories
-- 🟥 Deployment/Implementation
+- 🟥 DevOps/Deployment/Implementation
 - 🟧 Reflection/Feedback
 - 🟨 Documentation
 - 🟩 Backend
